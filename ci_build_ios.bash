@@ -1,6 +1,6 @@
 #!/bin/bash
 set -e
-export LIBFFI_VERSION=3.4.6
+export LIBFFI_VERSION=3.5.2
 export LWJGL_BUILD_OFFLINE=1
 export LWJGL_BUILD_ARCH=arm64
 
